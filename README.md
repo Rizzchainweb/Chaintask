@@ -1,2 +1,11 @@
-# Chaintask
-A decentralized freelance marketplace built with Solidity and Next.js.
+# ChainTask
+
+Personal Web3 portfolio project by Rizz_chain.
+
+## Setup
+npm install
+npx hardhat test
+npx hardhat run scripts/deploy.js
+
+## Demo
+Freelance marketplace with escrow payments.
